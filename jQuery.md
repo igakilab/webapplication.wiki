@@ -10,6 +10,5 @@ $("#TestArea").text("これはテストです");
 ちなみに、これをjQueryで書かないとすると以下のようになります。
 
 ```
-var area = document.getElementById("TestArea");
-area.innerHTML = "これはテストです";
+document.getElementById("TestArea").innerHTML = "これはテストです";
 ```
